@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 15:53:13 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 16:35:53 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 16:54:15 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -109,7 +109,11 @@ const char*	Form::AlreadySignedException::what() const throw()
 // ostream override
 std::ostream&	operator<<( std::ostream& os, const Form& form )
 {
-	os << form.getName() << ", form grade_to_sign: " << form.getGradeToSign()
-	<< " grade_to_execute: " << form.getGradeToExcec();
+	os << "Form:" << form.getName() << ". grade_to_sign: " << form.getGradeToSign()
+	<< " grade_to_execute: " << form.getGradeToExcec() << ". ";
+	if (form.getIsSigned())
+		os << "Form is signed.";
+	else
+		os << "Form is NOT signed.";
 	return (os);
 }

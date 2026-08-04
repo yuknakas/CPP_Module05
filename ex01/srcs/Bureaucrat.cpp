@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 00:36:27 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 16:40:34 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 16:51:59 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -106,11 +106,13 @@ void	Bureaucrat::signForm( Form &form ) const
 	{
 		std::cout << MAGENTA << _name << " couldn't sign " << form.getName()
 		<< " because " << e.what() << RESET << std::endl;
+		return ;
 	}
 	catch (Form::GradeTooLowException& e)
 	{
 		std::cout << MAGENTA << _name << " couldn't sign " << form.getName()
 		<< " because " << e.what() << RESET << std::endl;
+		return ;
 	}
-	std::cout << _name << " signed " << form.getName();
+	std::cout << _name << " signed " << form.getName() << "." << std::endl;;
 }

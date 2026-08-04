@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 11:56:43 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 16:46:41 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 16:49:55 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ int	main( void )
 	{
 		Form	law1("Speed Ticket", 0, 100);
 	}
-	catch (Bureaucrat::GradeTooHighException& e)
+	catch (Form::GradeTooHighException& e)
 	{
 		std::cout << RED << "Error: Cannnot construct Speed Ticket, " << e.what() << RESET << std::endl;
 	}
@@ -42,7 +42,7 @@ int	main( void )
 	{
 		Form	law2("Speed Ticket", 100, 200);
 	}
-	catch (Bureaucrat::GradeTooHighException& e)
+	catch (Form::GradeTooLowException& e)
 	{
 		std::cout << RED << "Error: Cannnot construct Speed Ticket, " << e.what() << RESET << std::endl;
 	}
