@@ -81,11 +81,11 @@ AI was used to understand some functions in c++ libraries. Namely, I have learne
 Exercises 00-03 are all placed in the root directory, with all files required for each exercise stored within their respective subdirectories (`ex00`-`ex03`). As usual for me, I have placed the `Makefile` in the root, and made subdirectories for all headers (`.hpp` files), and for all source files (`.cpp` files). The `Makefile` instructs to make a `objs/` directory for object files, and `deps/` directory for dependency files.
 
 # Resources
-- [^1]: [C++ Reference. “Handling Exceptions - Cppreference.Com.” 2024.](https://learn.microsoft.com/en-us/cpp/cpp/try-throw-and-catch-statements-cpp?view=msvc-170)  
-- [^2]: [C++ Reference. “std::exception - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/error/exception)
-- [^3]: [C++ Reference. “std::exception::operator= - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/error/exception/operator%3D)
-- [^4]: [C++ Reference. “std::exception::what - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/error/exception/what)
-- [^5]: [C++ Reference. “Throwing Exceptions - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/language/throw)
-- [^6]: [GeeksforGeeks. “Exception Handling in C++.” 23 Dec. 2013.](https://www.geeksforgeeks.org/cpp/exception-handling-c/)  
-- [^7]: [Microsoft. “Modern C++ Best Practices for Exceptions and Error Handling.” 19 June 2025.](https://learn.microsoft.com/en-us/cpp/cpp/errors-and-exception-handling-modern-cpp?view=msvc-170)  
-- [^8]: [Microsoft. “Try, Throw, and Catch Statements (C++).” 15 Feb. 2023.](https://learn.microsoft.com/en-us/cpp/cpp/try-throw-and-catch-statements-cpp?view=msvc-170)  
+[^1]: [C++ Reference. “Handling Exceptions - Cppreference.Com.” 2024.](https://learn.microsoft.com/en-us/cpp/cpp/try-throw-and-catch-statements-cpp?view=msvc-170)  
+[^2]: [C++ Reference. “std::exception - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/error/exception)
+[^3]: [C++ Reference. “std::exception::operator= - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/error/exception/operator%3D)
+[^4]: [C++ Reference. “std::exception::what - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/error/exception/what)
+[^5]: [C++ Reference. “Throwing Exceptions - Cppreference.Com.” 2024.](https://en.cppreference.com/cpp/language/throw)
+[^6]: [GeeksforGeeks. “Exception Handling in C++.” 23 Dec. 2013.](https://www.geeksforgeeks.org/cpp/exception-handling-c/)  
+[^7]: [Microsoft. “Modern C++ Best Practices for Exceptions and Error Handling.” 19 June 2025.](https://learn.microsoft.com/en-us/cpp/cpp/errors-and-exception-handling-modern-cpp?view=msvc-170)  
+[^8]: [Microsoft. “Try, Throw, and Catch Statements (C++).” 15 Feb. 2023.](https://learn.microsoft.com/en-us/cpp/cpp/try-throw-and-catch-statements-cpp?view=msvc-170)  
