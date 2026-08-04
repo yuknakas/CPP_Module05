@@ -6,14 +6,14 @@
 #    By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/04 12:14:45 by yuknakas          #+#    #+#              #
-#    Updated: 2026/08/04 21:58:25 by yuknakas         ###   ########.fr        #
+#    Updated: 2026/08/04 22:02:23 by yuknakas         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME	=	Bureaucrat
 CPP		=	c++ -Wall -Wextra -Werror -std=c++98 -pedantic
 
-SRCS	=	srcs/Bureaucrat.cpp srcs/Form.cpp srcs/ShrubberyCreationForm.cpp \
+SRCS	=	srcs/Bureaucrat.cpp srcs/AForm.cpp srcs/ShrubberyCreationForm.cpp \
 			srcs/RobotomyRequestForm.cpp srcs/PresidentialPardonForm.cpp \
 			srcs/main.cpp
 OBJS	=	$(SRCS:srcs/%.cpp=objs/%.o)

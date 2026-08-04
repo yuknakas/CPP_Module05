@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 00:36:27 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 16:51:59 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 21:39:28 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -96,7 +96,7 @@ std::ostream&	operator<<( std::ostream& os, const Bureaucrat& bureaucrat )
 }
 
 // additional functions
-void	Bureaucrat::signForm( Form &form ) const
+void	Bureaucrat::signForm( Form& form ) const
 {
 	try
 	{

@@ -6,7 +6,7 @@
 #    By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/04 12:14:45 by yuknakas          #+#    #+#              #
-#    Updated: 2026/08/04 12:29:35 by yuknakas         ###   ########.fr        #
+#    Updated: 2026/08/04 16:47:46 by yuknakas         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -38,6 +38,8 @@ clean:
 
 fclean: clean
 	rm -f $(NAME)
+
+re: fclean all
 
 -include $(DEPS)
 

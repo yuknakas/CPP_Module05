@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 11:56:43 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 21:57:36 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 22:01:01 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,9 +57,9 @@ int	main( void )
 	std::cout << std::endl;
 
 	std::cout << "==================== OCF ====================" << std::endl;
-	AForm	*blank = new PresidentialPardonForm();
-	AForm	*blank2 = new PresidentialPardonForm(*blank);
-	bob.signForm(*blank);
+	PresidentialPardonForm	blank;
+	PresidentialPardonForm	blank2(blank);
+	bob.signForm(blank);
 	std::cout << blank2 << std::endl;
 	blank2 = blank;
 	std::cout << blank2 << std::endl;

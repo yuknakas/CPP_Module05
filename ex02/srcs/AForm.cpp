@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   Form.cpp                                           :+:      :+:    :+:   */
+/*   AForm.cpp                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 15:53:13 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 17:16:03 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 22:04:50 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -104,6 +104,11 @@ const char*	AForm::GradeTooLowException::what() const throw()
 const char*	AForm::AlreadySignedException::what() const throw()
 {
 	return ("Form has already been signed.");
+}
+
+const char*	AForm::FormNotSignedException::what() const throw()
+{
+	return ("Form has not been signed yet for execution.");
 }
 
 // ostream override

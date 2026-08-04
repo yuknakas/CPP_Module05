@@ -6,24 +6,24 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 00:36:27 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 12:28:24 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 16:02:54 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../include/Bureaucrat.hpp"
 
-Bureaucrat::Bureaucrat( void ) : _name( "nobody" ), _grade(150)
+Bureaucrat::Bureaucrat( void ) : _name( "nobody" ), _grade( 150 )
 {
 	std::cout << BLUE << "Default Constructor called for " << _name << RESET << std::endl;
 }
 
-Bureaucrat::Bureaucrat( std::string name, int grade ) : _name(name)
+Bureaucrat::Bureaucrat( std::string name, int grade ) : _name( name )
 {
 	std::cout << CYAN << "Default Constructor called for " << _name << RESET << std::endl;
 	this->setGrade(grade);
 }
 
-Bureaucrat::Bureaucrat( const Bureaucrat& other ) : _name( other.getName() )
+Bureaucrat::Bureaucrat( const Bureaucrat& other ) : _name( other.getName() + "_clone" )
 {
 	std::cout << YELLOW << "Copy Constructor called for "
 	<< other.getName() << RESET << std::endl;

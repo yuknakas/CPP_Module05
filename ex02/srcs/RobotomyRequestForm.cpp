@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 18:48:11 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 21:16:10 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 22:06:42 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,7 +70,8 @@ void	RobotomyRequestForm::execute( Bureaucrat const& executor ) const
 
 	std::cout << "BRRRRRRRRRRRRRRRRRRRRR (Drilling Noises)" << std::endl;
 	if (rand() % 2)
-		std::cout << "Robotomy Sucess! " << _target << " was sucessfully Robotomized!";
+		std::cout << "Robotomy Sucess! " << _target
+		<< " was sucessfully Robotomized!" << std::endl;
 	else
-		std::cout << "Robotomy Failed on " << _target << "...";
+		std::cout << "Robotomy Failed on " << _target << "..." << std::endl;
 }
