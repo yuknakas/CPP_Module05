@@ -69,7 +69,7 @@ void	ShrubberyCreationForm::execute( Bureaucrat const& executor ) const
 		throw GradeTooLowException();
 
 	std::ofstream	outfile;
-	outfile.open((_target + "_shruberry").c_str(), std::ios::out);
+	outfile.open((_target + "_shrubberry").c_str(), std::ios::out);
 	if (!outfile.is_open())
 	{
 		std::cout << RED << "Error: Failed to Open File." << RESET << std::endl;

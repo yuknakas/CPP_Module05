@@ -1,0 +1,5 @@
+.vscode
+Bureaucrat
+objs/
+deps/
+*_shrubberry

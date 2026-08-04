@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 00:36:27 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 21:39:28 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 22:58:56 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -114,5 +114,5 @@ void	Bureaucrat::signForm( Form& form ) const
 		<< " because " << e.what() << RESET << std::endl;
 		return ;
 	}
-	std::cout << _name << " signed " << form.getName() << "." << std::endl;;
+	std::cout << _name << " signed " << form.getName() << "." << std::endl;
 }

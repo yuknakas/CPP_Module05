@@ -6,7 +6,7 @@
 #    By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/04 12:14:45 by yuknakas          #+#    #+#              #
-#    Updated: 2026/08/04 22:02:23 by yuknakas         ###   ########.fr        #
+#    Updated: 2026/08/04 23:08:18 by yuknakas         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,7 +25,7 @@ test: all
 	./Bureaucrat
 
 test-val: all
-	valgrind -q ./Bureaucrat
+	valgrind --leak-check=full --show-leak-kinds=all ./Bureaucrat
 
 $(NAME): $(OBJS)
 	$(CPP) $(OBJS) -o $(NAME)

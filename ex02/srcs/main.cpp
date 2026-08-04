@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 11:56:43 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 22:01:01 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 23:08:42 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,6 +66,10 @@ int	main( void )
 	std::cout << std::endl;
 	
 	std::cout << "==================== TEST END ====================" << std::endl;
-	
+	delete shrub;
+	delete robotomy;
+	delete form;
+	delete form2;
+
 	return (0);
 }
