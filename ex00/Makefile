@@ -6,7 +6,7 @@
 #    By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/04 12:14:45 by yuknakas          #+#    #+#              #
-#    Updated: 2026/08/04 12:23:28 by yuknakas         ###   ########.fr        #
+#    Updated: 2026/08/04 12:29:35 by yuknakas         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -29,10 +29,12 @@ $(NAME): $(OBJS)
 	$(CPP) $(OBJS) -o $(NAME)
 
 objs/%.o: srcs/%.cpp
+	mkdir -p objs
+	mkdir -p deps
 	$(CPP) -MMD -MF"$(@:objs/%.o=deps/%.d)" -c $< -o $@
 
 clean:
-	rm -f $(OBJS) $(DEPS)
+	rm -rf objs deps
 
 fclean: clean
 	rm -f $(NAME)

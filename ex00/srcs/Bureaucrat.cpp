@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 00:36:27 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 12:00:57 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/08/04 12:28:24 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ Bureaucrat::Bureaucrat( std::string name, int grade ) : _name(name)
 	this->setGrade(grade);
 }
 
-Bureaucrat::Bureaucrat( const Bureaucrat& other )
+Bureaucrat::Bureaucrat( const Bureaucrat& other ) : _name( other.getName() )
 {
 	std::cout << YELLOW << "Copy Constructor called for "
 	<< other.getName() << RESET << std::endl;
@@ -63,7 +63,7 @@ void	Bureaucrat::incrementGrade( void )
 	this->setGrade(this->getGrade() - 1);
 }
 
-void	Bureaucrat::incrementGrade( void )
+void	Bureaucrat::decrementGrade( void )
 {
 	std::cout << MAGENTA << "Decrement Grade Attempted for "
 	<< _name << RESET << std::endl;
