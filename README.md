@@ -83,7 +83,7 @@ The `std::exception` or `class exception;` is defined in header `<exception>`, a
 | what (virtual)	| returns a string to explain error |
 
 In C++98 standards, the two member functions are declared as follows:
-```
+```cpp
 exception& operator=( const exception& other ) throw();
 virtual const char* what() const throw();
 ```
