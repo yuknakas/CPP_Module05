@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 22:43:57 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/08/04 23:03:39 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/12/26 19:11:19 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,22 +40,32 @@ Intern::~Intern()
 
 AForm*	Intern::makeForm( std::string form_type, std::string target )
 {
-	if (form_type.compare("ShrubberyCreationForm") == 0)
+	std::string	forms[] = {"ShrubberyCreationForm", "RobotomyRequestForm", "PresidentialPardonForm"};
+	int			i;
+	
+	i = 0;
+	while (i < 3)
 	{
-		std::cout << "Intern creates ShrubberyCreationForm" << std::endl;
-		return (new ShrubberyCreationForm(target));
+		if (!forms[i].compare(form_type.c_str()))
+			break ;
+		++i;
 	}
-	if (form_type.compare("RobotomyRequestForm") == 0)
+	switch (i)
 	{
-		std::cout << "Intern creates RobotomyRequestForm" << std::endl;
-		return (new RobotomyRequestForm(target));
+		case (0):
+			std::cout << "Intern creates ShrubberyCreationForm" << std::endl;
+			return (new ShrubberyCreationForm(target));
+		case (1):
+			std::cout << "Intern creates RobotomyRequestForm" << std::endl;
+			return (new RobotomyRequestForm(target));
+		case (2):
+			std::cout << "Intern creates PresidentialPardonForm" << std::endl;
+			return (new PresidentialPardonForm(target));
+		
+		default:
+			std::cout << RED << "Error: Form of type " << form_type << " does not exist."
+			<< RESET << std::endl;
+			break ;
 	}
-	if (form_type.compare("PresidentialPardonForm") == 0)
-	{
-		std::cout << "Intern creates PresidentialPardonForm" << std::endl;
-		return (new PresidentialPardonForm(target));
-	}
-	std::cout << RED << "Error: Form of type " << form_type << " does not exist."
-	<< RESET << std::endl;
 	return (NULL);
 }
