@@ -6,7 +6,7 @@
 /*   By: yuknakas <yuknakas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/04 22:43:57 by yuknakas          #+#    #+#             */
-/*   Updated: 2026/12/26 19:11:19 by yuknakas         ###   ########.fr       */
+/*   Updated: 2026/12/26 19:21:15 by yuknakas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,13 +53,13 @@ AForm*	Intern::makeForm( std::string form_type, std::string target )
 	switch (i)
 	{
 		case (0):
-			std::cout << "Intern creates ShrubberyCreationForm" << std::endl;
+			std::cout << GREEN << "Intern creates ShrubberyCreationForm" << RESET << std::endl;
 			return (new ShrubberyCreationForm(target));
 		case (1):
-			std::cout << "Intern creates RobotomyRequestForm" << std::endl;
+			std::cout << GREEN << "Intern creates RobotomyRequestForm" << RESET << std::endl;
 			return (new RobotomyRequestForm(target));
 		case (2):
-			std::cout << "Intern creates PresidentialPardonForm" << std::endl;
+			std::cout << GREEN << "Intern creates PresidentialPardonForm" << RESET << std::endl;
 			return (new PresidentialPardonForm(target));
 		
 		default:
